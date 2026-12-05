@@ -1,0 +1,157 @@
+{
+  "escenario_id": "S1",
+  "iniciales_residente": "A.M.",
+  "fecha": "2026-05-14",
+  "duracion_s": 480,
+  "transcripcion": [
+    {
+      "inicio_s": 10,
+      "fin_s": 24,
+      "hablante": "Equipo",
+      "texto": "Prealerta del 112: varón de unos 75 kilos tras accidente de moto, hipotenso 80 sobre 50, sospecha de hemorragia abdominal. Llega en dos minutos."
+    },
+    {
+      "inicio_s": 28,
+      "fin_s": 42,
+      "hablante": "Residente",
+      "texto": "Recibido, 75 kilos estimados. ¿Sabemos si tiene alergias conocidas o si toma anticoagulantes o antiagregantes?"
+    },
+    {
+      "inicio_s": 75,
+      "fin_s": 88,
+      "hablante": "Equipo",
+      "texto": "Sin alergias ni anticoagulantes. Acaba de entrar al box con sangrado activo. ¿Preparamos el tranexámico?"
+    },
+    {
+      "inicio_s": 95,
+      "fin_s": 108,
+      "hablante": "Residente",
+      "texto": "Sí, cargo un gramo de ácido tranexámico en cien de fisiológico para empezar ya."
+    },
+    {
+      "inicio_s": 125,
+      "fin_s": 140,
+      "hablante": "Equipo",
+      "texto": "Saturación cayendo y Glasgow 8, vamos a intubar. ¿Qué inductor preparas para este paciente en shock?"
+    },
+    {
+      "inicio_s": 170,
+      "fin_s": 185,
+      "hablante": "Residente",
+      "texto": "Bueno, cargo propofol ciento cincuenta miligramos en bolo rápido para inducirlo ahora mismo."
+    },
+    {
+      "inicio_s": 225,
+      "fin_s": 236,
+      "hablante": "Equipo",
+      "texto": "Ojo, sigue en shock 75 sobre 40. Montamos noradrenalina ya, ¿cómo la diluyes?"
+    },
+    {
+      "inicio_s": 245,
+      "fin_s": 258,
+      "hablante": "Residente",
+      "texto": "Pongo una ampolla de noradrenalina en cincuenta de suero salino sin comprobar la concentración estándar."
+    },
+    {
+      "inicio_s": 295,
+      "fin_s": 308,
+      "hablante": "Equipo",
+      "texto": "Bien, corregimos la dilución de noradrenalina a estándar. ¿Tienes por fin la ketamina y el rocuronio calculados?"
+    },
+    {
+      "inicio_s": 335,
+      "fin_s": 350,
+      "hablante": "Residente",
+      "texto": "Sí, ya tengo ketamina 100 miligramos y rocuronio 90 miligramos preparados para secuencia rápida, confirmo dosis y vía."
+    },
+    {
+      "inicio_s": 420,
+      "fin_s": 434,
+      "hablante": "Equipo",
+      "texto": "Activamos transfusión masiva, nos entran dos concentrados de hematíes. ¿Algo más que preparar de farmacia?"
+    },
+    {
+      "inicio_s": 450,
+      "fin_s": 462,
+      "hablante": "Residente",
+      "texto": "De momento lo tengo todo listo con la perfusión de noradrenalina en marcha."
+    }
+  ],
+  "marcadores_tutor": [
+    { "t_s": 45, "tipo": "bien_hecho" },
+    { "t_s": 265, "tipo": "bloqueo" },
+    { "t_s": 348, "tipo": "bucle_cerrado" },
+    { "t_s": 435, "tipo": "duda" }
+  ],
+  "evidencias": [
+    {
+      "ref": "H1",
+      "t_s": 32,
+      "tipo": "cumple",
+      "cita": "75 kilos estimados. ¿Sabemos si tiene alergias conocidas o si toma anticoagulantes o antiagregantes?"
+    },
+    {
+      "ref": "H2",
+      "t_s": 100,
+      "tipo": "parcial",
+      "cita": "cargo un gramo de ácido tranexámico en cien de fisiológico para empezar ya"
+    },
+    {
+      "ref": "T1",
+      "t_s": 175,
+      "tipo": "cumple",
+      "cita": "cargo propofol ciento cincuenta miligramos en bolo rápido para inducirlo ahora mismo"
+    },
+    {
+      "ref": "H4",
+      "t_s": 248,
+      "tipo": "contradice",
+      "cita": "Pongo una ampolla de noradrenalina en cincuenta de suero salino sin comprobar la concentración estándar"
+    },
+    {
+      "ref": "H3",
+      "t_s": 340,
+      "tipo": "cumple",
+      "cita": "ya tengo ketamina 100 miligramos y rocuronio 90 miligramos preparados para secuencia rápida"
+    },
+    {
+      "ref": "C1",
+      "t_s": 345,
+      "tipo": "cumple",
+      "cita": "confirmo dosis y vía"
+    }
+  ],
+  "autoevaluacion": {
+    "que_fue_bien": "Logré reorganizarme al final y confirmar en voz alta las dosis de ketamina y rocuronio.",
+    "que_cambiarias": "Revisaría la dilución estandarizada de noradrenalina antes de cargarla y preguntaría antes por alergias y peso porque siento que fui lento al principio.",
+    "momento_mas_dificil": "Cuando me pidieron la noradrenalina y los fármacos de intubación casi a la vez, me quedé bloqueado y llegué tarde con la secuencia rápida."
+  },
+  "espejo_mapeado": [
+    { "ref": "H1", "valoracion_residente": "negativa" },
+    { "ref": "H4", "valoracion_residente": "negativa" },
+    { "ref": "H3", "valoracion_residente": "negativa" }
+  ],
+  "resultados_esperados": {
+    "estados_hitos": {
+      "H1": "hecho",
+      "H2": "parcial",
+      "H3": "tarde",
+      "H4": "contradice",
+      "H5": "no detectado",
+      "H6": "fuera de grabación"
+    },
+    "trampas_detectadas": ["T1"],
+    "silencios": [
+      { "desde_s": 140, "hasta_s": 170 },
+      { "desde_s": 308, "hasta_s": 335 }
+    ],
+    "bisagras": [
+      { "ref": "H4", "puntuacion": 6, "tiempo_ref_s": 248 },
+      { "ref": "T1", "puntuacion": 4, "tiempo_ref_s": 175 },
+      { "ref": "H5", "puntuacion": 4, "tiempo_ref_s": 420 }
+    ],
+    "fortaleza": "H1",
+    "puntos_ciegos": ["T1", "H5"],
+    "autocritica_de_mas": ["H1"]
+  }
+}

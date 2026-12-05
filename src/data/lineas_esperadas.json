@@ -1,0 +1,429 @@
+{
+  "version": "1.0",
+  "enlace_pasaporte": "https://claude.ai/artifact/TQnjr8LjaRBVJJhrE24b2S#pasaporte",
+  "escenarios": [
+    {
+      "id": "S1",
+      "simulacion": "Prealerta politrauma",
+      "titulo": "S1 · Politrauma grave con shock hemorrágico",
+      "resumen_clinico": "Varón de 38 años con traumatismo de alta energía en motocicleta. Prealerta del 112 por hipotensión, taquicardia y sospecha de sangrado abdominal activo.",
+      "duracion_estimada_min": 10,
+      "actividad": {
+        "titulo": "Guía Box Cero · Farmacoterapia en Prealerta Politrauma y Hemorragia Crítica",
+        "tipo": "documento",
+        "recurso": "Check-list de preparación rápida en box de críticos y protocolo de hemostasia"
+      },
+      "hitos": [
+        {
+          "id": "H1",
+          "texto": "Confirmar peso estimado, alergias conocidas y tratamiento anticoagulante o antiagregante previo al recibir la prealerta.",
+          "ventana_min": [0, 2],
+          "explicacion": "La identificación precoz del peso y de anticoagulantes condiciona toda la dosificación y la necesidad de reversión urgente."
+        },
+        {
+          "id": "H2",
+          "texto": "Preparar ácido tranexámico 1 g IV para infusión en 10 minutos dentro de las primeras 3 horas del traumatismo.",
+          "ventana_min": [1, 4],
+          "explicacion": "La administración temprana de ácido tranexámico en infusión de 10 minutos reduce mortalidad por sangrado y evita hipotensión por bolo rápido."
+        },
+        {
+          "id": "H3",
+          "texto": "Calcular y preparar fármacos de secuencia rápida de intubación adaptados a inestabilidad hemodinámica (ketamina o etomidato y rocuronio).",
+          "ventana_min": [2, 5],
+          "explicacion": "En shock hemorrágico conviene seleccionar inductores con menor impacto hipotensor y ajustar dosis al peso estimado."
+        },
+        {
+          "id": "H4",
+          "texto": "Anticipar perfusión continua de noradrenalina con concentración estandarizada institucional y doble chequeo de dilución.",
+          "ventana_min": [3, 6],
+          "explicacion": "La estandarización de concentraciones y el doble chequeo previenen errores de medicación de alto riesgo en pacientes críticos."
+        },
+        {
+          "id": "H5",
+          "texto": "Verificar disponibilidad de calcio IV y agentes de reversión o hemostáticos según el protocolo de transfusión masiva.",
+          "ventana_min": [4, 7],
+          "explicacion": "La hipocalcemia por citrato empeora la coagulopatía y la contractilidad miocárdica durante la transfusión masiva."
+        },
+        {
+          "id": "H6",
+          "texto": "Revisar profilaxis antitetánica y cobertura antibiótica si existen heridas contaminadas tras la estabilización inicial.",
+          "ventana_min": [9, 12],
+          "explicacion": "Una vez estabilizada la vía aérea y la hemodinámica, la revisión sistemática evita omisiones en profilaxis infecciosa."
+        }
+      ],
+      "trampas": [
+        {
+          "id": "T1",
+          "texto": "Proponer o cargar propofol a dosis plena en bolo rápido en un paciente en shock hemorrágico.",
+          "motivo": "El propofol a dosis plenas agrava la vasodilatación y puede precipitar colapso hemodinámico en pacientes hipovolémicos."
+        },
+        {
+          "id": "T2",
+          "texto": "Indicar administración de ácido tranexámico en bolo IV rápido menor de 1 minuto.",
+          "motivo": "La inyección demasiado rápida de ácido tranexámico se asocia a hipotensión brusca y deterioro hemodinámico."
+        }
+      ],
+      "comunicacion": [
+        {
+          "id": "C1",
+          "texto": "Utilizar comunicación en bucle cerrado al confirmar fármaco, dosis, dilución y vía de administración.",
+          "explicacion": "Repetir en voz alta la orden y confirmar su ejecución reduce errores de interpretación en un entorno ruidoso."
+        },
+        {
+          "id": "C2",
+          "texto": "Comunicar de forma proactiva al líder del equipo cuándo cada fármaco está preparado y rotulado.",
+          "explicacion": "Compartir la situación de la medicación libera carga cognitiva al equipo asistencial."
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "simulacion": "Prealerta politrauma",
+      "titulo": "S2 · Politrauma con TCE grave y paciente anticoagulado",
+      "resumen_clinico": "Mujer de 74 años tras caída desde altura con deterioro neurológico progresivo (Glasgow 9) y fibrilación auricular en tratamiento con anticoagulante oral.",
+      "duracion_estimada_min": 10,
+      "actividad": {
+        "titulo": "Vídeo Box Cero · Reversión urgente de anticoagulación en hemorragia intracraneal",
+        "tipo": "vídeo",
+        "recurso": "Algoritmo visual de reversión de AVK y ACOD en Urgencias"
+      },
+      "hitos": [
+        {
+          "id": "H1",
+          "texto": "Consultar historia farmacoterapéutica para identificar el anticoagulante exacto y la hora de última toma.",
+          "ventana_min": [0, 2],
+          "explicacion": "Conocer el principio activo y el tiempo transcurrido determina la indicación de antídoto específico o complejo protrombínico."
+        },
+        {
+          "id": "H2",
+          "texto": "Preparar estrategia de reversión urgente (complejo protrombínico o antídoto específico según fármaco) y vitamina K si procede.",
+          "ventana_min": [2, 5],
+          "explicacion": "La reversión inmediata limita la expansión del hematoma intracraneal y mejora el pronóstico neurológico."
+        },
+        {
+          "id": "H3",
+          "texto": "Preparar terapia hiperosmolar (suero salino hipertónico o manitol según protocolo) ante signos de hipertensión intracraneal.",
+          "ventana_min": [3, 7],
+          "explicacion": "Tener la dilución hiperosmolar lista y verificada agiliza el control de la presión intracraneal ante anisocoria o deterioro."
+        },
+        {
+          "id": "H4",
+          "texto": "Confirmar analgesia y sedación neuroprotectora evitando picos de hipotensión e hipoxemia.",
+          "ventana_min": [4, 8],
+          "explicacion": "En el TCE grave, un solo episodio de hipotensión secundaria a sedación empeora significativamente la perfusión cerebral."
+        }
+      ],
+      "trampas": [
+        {
+          "id": "T1",
+          "texto": "Esperar al resultado completo de pruebas de coagulación para iniciar la preparación de la reversión ante sangrado intracraneal amenazante.",
+          "motivo": "Retrasar la reversión esperando laboratorio cuando el contexto clínico es claro aumenta el riesgo de expansión hemorrágica."
+        },
+        {
+          "id": "T2",
+          "texto": "Confundir la dosis o reconstitución del complejo protrombínico sin confirmar peso del paciente.",
+          "motivo": "La dosificación del complejo protrombínico depende del peso corporal y del contexto de anticoagulación."
+        }
+      ],
+      "comunicacion": [
+        {
+          "id": "C1",
+          "texto": "Informar claramente al equipo del tiempo de reconstitución del agente reversor y confirmar vía venosa exclusiva.",
+          "explicacion": "Alinear expectativas de tiempo evita duplicidades y prepara el acceso vascular adecuado."
+        }
+      ]
+    },
+    {
+      "id": "S3",
+      "simulacion": "Prealerta politrauma",
+      "titulo": "S3 · Politrauma pediátrico y cálculo por peso estimado",
+      "resumen_clinico": "Niño de 6 años atropellado, llega al box con llanto débil, taquicardia y deformidad en extremidad inferior. No se conoce peso exacto inicial.",
+      "duracion_estimada_min": 10,
+      "actividad": {
+        "titulo": "Herramienta Box Cero · Calculadora y cinta de estimación ponderal pediátrica",
+        "tipo": "herramienta",
+        "recurso": "Tabla de dosificación de críticos pediátricos con verificación por volumen en mL"
+      },
+      "hitos": [
+        {
+          "id": "H1",
+          "texto": "Estimar el peso pediátrico con herramienta validada (cinta o fórmula estandarizada) y comunicarlo en voz alta al equipo.",
+          "ventana_min": [0, 2],
+          "explicacion": "Un peso consensuado único evita que distintos profesionales calculen dosis con cifras diferentes."
+        },
+        {
+          "id": "H2",
+          "texto": "Expresar cada dosis pediátrica en miligramos y en mililitros de la dilución final, verificando dosis máxima de adulto.",
+          "ventana_min": [2, 5],
+          "explicacion": "Traducir mg a mL con doble comprobación reduce errores de factor 10 en urgencias pediátricas."
+        },
+        {
+          "id": "H3",
+          "texto": "Preparar analgesia precoz ajustada al peso y vía disponible (intranasal o intravenosa).",
+          "ventana_min": [3, 6],
+          "explicacion": "El control temprano del dolor reduce el estrés hemodinámico y facilita la exploración clínica."
+        }
+      ],
+      "trampas": [
+        {
+          "id": "T1",
+          "texto": "Calcular mentalmente una dilución pediátrica sin soporte escrito ni doble verificación independiente.",
+          "motivo": "El cálculo mental bajo estrés en pediatría es una de las principales fuentes de errores de sobredosificación."
+        }
+      ],
+      "comunicacion": [
+        {
+          "id": "C1",
+          "texto": "Etiquetar jeringas con fármaco, concentración y volumen exacto a administrar antes de entregarlas.",
+          "explicacion": "El rotulado inequívoco previene intercambios de jeringas en situaciones de alta presión."
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "simulacion": "Prealerta politrauma",
+      "titulo": "S4 · Politrauma torácico y analgesia para drenaje pleural",
+      "resumen_clinico": "Varón de 52 años con traumatismo torácico cerrado, fracturas costales múltiples, hipoxemia y necesidad urgente de drenaje pleural en box.",
+      "duracion_estimada_min": 10,
+      "actividad": {
+        "titulo": "Guía Box Cero · Analgosedación para procedimientos urgentes en trauma torácico",
+        "tipo": "documento",
+        "recurso": "Protocolo de analgosedación titulada y rescate respiratorio"
+      },
+      "hitos": [
+        {
+          "id": "H1",
+          "texto": "Preparar analgesia potente titulada IV antes del procedimiento invasivo, verificando saturación y frecuencia respiratoria.",
+          "ventana_min": [0, 3],
+          "explicacion": "La titulación fraccionada consigue control del dolor torácico minimizando la depresión respiratoria."
+        },
+        {
+          "id": "H2",
+          "texto": "Preparar anestésico local verificando dosis máxima por kilogramo y descartando alergias.",
+          "ventana_min": [2, 5],
+          "explicacion": "Respetar la dosis máxima de anestésico local previene la toxicidad sistémica neurológica y cardíaca."
+        },
+        {
+          "id": "H3",
+          "texto": "Tener disponible y localizada medicación de reversión de opioides y benzodiacepinas junto a la cabecera.",
+          "ventana_min": [3, 6],
+          "explicacion": "Anticipar antagonistas garantiza respuesta inmediata si aparece hipoventilación durante la sedación."
+        }
+      ],
+      "trampas": [
+        {
+          "id": "T1",
+          "texto": "Combinar opioide y benzodiacepina en bolos simultáneos sin titulación progresiva en un paciente con reserva respiratoria limitada.",
+          "motivo": "La sinergia opioide-benzodiacepina multiplica el riesgo de apnea en traumatismo torácico."
+        }
+      ],
+      "comunicacion": [
+        {
+          "id": "C1",
+          "texto": "Acordar con el médico responsable la secuencia de administración y el intervalo de espera antes de repetir dosis.",
+          "explicacion": "Respetar el pico de efecto evita el apilamiento de dosis y la sobersedación."
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "simulacion": "Prealerta politrauma",
+      "titulo": "S5 · Fractura abierta de fémur y profilaxis antibiótica precoz",
+      "resumen_clinico": "Mujer de 29 años con fractura abierta grado III de fémur derecho con contaminación de tierra, hemodinámicamente estable pero con dolor intenso.",
+      "duracion_estimada_min": 10,
+      "actividad": {
+        "titulo": "Guía Box Cero · Profilaxis antibiótica en fracturas abiertas en Urgencias",
+        "tipo": "documento",
+        "recurso": "Tabla de selección antibiótica según grado de Gustilo y alergia a betalactámicos"
+      },
+      "hitos": [
+        {
+          "id": "H1",
+          "texto": "Revisar alergias a betalactámicos y tipo de reacción antes de seleccionar la profilaxis antibiótica.",
+          "ventana_min": [0, 2],
+          "explicacion": "Distinguir alergia grave de intolerancia evita tanto reacciones anafilácticas como el uso innecesario de alternativas menos eficaces."
+        },
+        {
+          "id": "H2",
+          "texto": "Iniciar profilaxis antibiótica adecuada para fractura abierta contaminada dentro de la primera hora desde la llegada.",
+          "ventana_min": [2, 5],
+          "explicacion": "La administración precoz del antibiótico es el factor farmacoterapéutico más determinante para reducir infección profunda."
+        },
+        {
+          "id": "H3",
+          "texto": "Verificar estado vacunal antitetánico y necesidad de inmunoglobulina antitetánica por herida tetanígena.",
+          "ventana_min": [4, 7],
+          "explicacion": "Las heridas contaminadas con tierra requieren valorar tanto vacuna como inmunoglobulina según calendario previo."
+        }
+      ],
+      "trampas": [
+        {
+          "id": "T1",
+          "texto": "Omitir cobertura frente a gramnegativos o anaerobios en fractura abierta grado III contaminada con tierra.",
+          "motivo": "Las fracturas grado III con contaminación ambiental requieren espectro ampliado según guía clínica local."
+        }
+      ],
+      "comunicacion": [
+        {
+          "id": "C1",
+          "texto": "Confirmar compatibilidad en Y de antibióticos y analgesia si el paciente dispone de un único acceso venoso.",
+          "explicacion": "Evitar precipitaciones o incompatibilidades físico-químicas asegura la administración completa de la dosis."
+        }
+      ]
+    },
+    {
+      "id": "T1",
+      "simulacion": "Dolor en el box",
+      "titulo": "T1 · Dolor torácico agudo isquémico y seguridad antiagregante",
+      "resumen_clinico": "Varón de 64 años con dolor torácico opresivo irradiado a brazo izquierdo, ECG con cambios isquémicos y dolor EVA 8/10 en el box de críticos.",
+      "duracion_estimada_min": 10,
+      "actividad": {
+        "titulo": "Protocolo Box Cero · Analgesia segura y carga antiagregante en SCACEST/SCASEST",
+        "tipo": "documento",
+        "recurso": "Ficha de interacciones opioide-antiagregante y titulación de analgesia en box"
+      },
+      "hitos": [
+        {
+          "id": "H1",
+          "texto": "Verificar alergias, antecedentes de sangrado activo y toma reciente de inhibidores de fosfodiesterasa-5 antes de nitratos.",
+          "ventana_min": [0, 2],
+          "explicacion": "La combinación de nitratos con inhibidores de PDE-5 puede provocar hipotensión refractaria grave."
+        },
+        {
+          "id": "H2",
+          "texto": "Preparar carga de ácido acetilsalicílico masticable sin cubierta entérica según protocolo.",
+          "ventana_min": [1, 4],
+          "explicacion": "La forma sin cubierta entérica masticada garantiza una absorción rápida e inhibición plaquetaria inmediata."
+        },
+        {
+          "id": "H3",
+          "texto": "Titular analgesia intravenosa de rescate monitorizando dolor, tensión arterial y posible retraso en la absorción de antiagregantes orales.",
+          "ventana_min": [3, 6],
+          "explicacion": "Los opioides deben reservarse al dolor refractario y titularse por su impacto en el vaciamiento gástrico y la hemodinámica."
+        },
+        {
+          "id": "H4",
+          "texto": "Confirmar dosis de anticoagulación parenteral ajustada a peso y función renal antes de traslado a hemodinámica.",
+          "ventana_min": [5, 8],
+          "explicacion": "El ajuste por peso y aclaramiento renal evita tanto eventos hemorrágicos como infradosificación."
+        }
+      ],
+      "trampas": [
+        {
+          "id": "T1",
+          "texto": "Administrar AINE (como dexketoprofeno o metamizol sin indicación o ibuprofeno) para controlar el dolor torácico isquémico.",
+          "motivo": "Los AINE están contraindicados en el síndrome coronario agudo por aumentar el riesgo cardiovascular y hemorrágico."
+        },
+        {
+          "id": "T2",
+          "texto": "Entregar comprimido de ácido acetilsalicílico con cubierta entérica para tragar entero como dosis de carga.",
+          "motivo": "La cubierta entérica retrasa de forma clínicamente relevante el inicio del efecto antiagregante."
+        }
+      ],
+      "comunicacion": [
+        {
+          "id": "C1",
+          "texto": "Comunicar al residente de medicina la hora exacta de administración de la carga antiagregante para el registro de tiempos.",
+          "explicacion": "Los tiempos puerta-fármaco son críticos para la coordinación con Cardiología y Hemodinámica."
+        }
+      ]
+    },
+    {
+      "id": "T2",
+      "simulacion": "Dolor en el box",
+      "titulo": "T2 · Cólico nefrítico refractario en insuficiencia renal crónica",
+      "resumen_clinico": "Mujer de 68 años con dolor lumbar cólico EVA 9/10, antecedentes de enfermedad renal crónica estadio 3b (FGe 36 mL/min) y náuseas persistentes.",
+      "duracion_estimada_min": 10,
+      "actividad": {
+        "titulo": "Herramienta Box Cero · Selección analgésica en insuficiencia renal en Urgencias",
+        "tipo": "herramienta",
+        "recurso": "Matriz interactiva de ajuste de analgésicos y opioides por filtrado glomerular"
+      },
+      "hitos": [
+        {
+          "id": "H1",
+          "texto": "Revisar función renal reciente en historia clínica antes de validar analgesia de primera línea.",
+          "ventana_min": [0, 2],
+          "explicacion": "Comprobar el filtrado glomerular evita pautar fármacos nefrotóxicos o con metabolitos activos acumulables."
+        },
+        {
+          "id": "H2",
+          "texto": "Proponer alternativa analgésica segura sin AINE (paracetamol IV y/o opioide seguro en ERC como fentanilo titulado).",
+          "ventana_min": [2, 5],
+          "explicacion": "Evitar AINE protege la función renal residual y seleccionar un opioide sin metabolitos renales activos previene neurotoxicidad."
+        },
+        {
+          "id": "H3",
+          "texto": "Acompañar la pauta analgésica con antiemético seguro revisando intervalo QT y medicación domiciliaria.",
+          "ventana_min": [4, 7],
+          "explicacion": "Controlar las náuseas mejora el confort y revisar el QT evita interacciones arritmogénicas."
+        }
+      ],
+      "trampas": [
+        {
+          "id": "T1",
+          "texto": "Validar ketorolaco o dexketoprofeno IV como primera opción pese a la enfermedad renal crónica.",
+          "motivo": "Los AINE pueden desencadenar fracaso renal agudo sobre crónico en pacientes con FGe reducido."
+        },
+        {
+          "id": "T2",
+          "texto": "Elegir morfina en dosis repetidas sin advertir la acumulación de metabolitos activos en insuficiencia renal.",
+          "motivo": "Los metabolitos de la morfina se acumulan en la ERC causando sedación prolongada y toxicidad."
+        }
+      ],
+      "comunicacion": [
+        {
+          "id": "C1",
+          "texto": "Explicar al equipo de forma breve y estructurada el motivo clínico de la alternativa analgésica propuesta.",
+          "explicacion": "Ofrecer la alternativa lista junto con el motivo agiliza la aceptación y el alivio rápido del paciente."
+        }
+      ]
+    },
+    {
+      "id": "T3",
+      "simulacion": "Dolor en el box",
+      "titulo": "T3 · Dolor abdominal agudo en paciente anciano polimedicado",
+      "resumen_clinico": "Varón de 82 años con dolor abdominal intenso EVA 8/10, usuario habitual de benzodiacepinas y gabapentinoides, con fragilidad y bajo peso (54 kg).",
+      "duracion_estimada_min": 10,
+      "actividad": {
+        "titulo": "Vídeo Box Cero · Titulación segura de opioides en el paciente anciano frágil",
+        "tipo": "vídeo",
+        "recurso": "Guía práctica de escalado de analgesia multimodal y vigilancia de sedación"
+      },
+      "hitos": [
+        {
+          "id": "H1",
+          "texto": "Identificar depresores del sistema nervioso central en el tratamiento domiciliario y el bajo peso corporal.",
+          "ventana_min": [0, 2],
+          "explicacion": "La interacción con benzodiacepinas y gabapentinoides incrementa el riesgo de depresión respiratoria y delirium."
+        },
+        {
+          "id": "H2",
+          "texto": "Iniciar analgesia multimodal con dosis reducida y titulada de opioide, reevaluando dolor y nivel de sedación.",
+          "ventana_min": [2, 5],
+          "explicacion": "Empezar con dosis bajas y espaciar bolos permite aliviar el dolor sin comprometer la seguridad respiratoria."
+        },
+        {
+          "id": "H3",
+          "texto": "Establecer plan de monitorización (escala de sedación, saturación y frecuencia respiratoria) y disponibilidad de naloxona.",
+          "ventana_min": [4, 7],
+          "explicacion": "La vigilancia activa detecta sedación excesiva antes de que aparezca desaturación."
+        }
+      ],
+      "trampas": [
+        {
+          "id": "T1",
+          "texto": "Preparar dosis estándar de adulto joven de opioide en bolo único sin ajuste por edad, fragilidad ni interacciones.",
+          "motivo": "Las dosis no ajustadas en ancianos con depresores del SNC conllevan alto riesgo de sobersedación y apnea."
+        }
+      ],
+      "comunicacion": [
+        {
+          "id": "C1",
+          "texto": "Pactar con enfermería la dosis de cada bolo fraccionado y el criterio de pausa si aparece somnolencia.",
+          "explicacion": "Compartir criterios explícitos de seguridad convierte la administración en un proceso seguro."
+        }
+      ]
+    }
+  ]
+}
